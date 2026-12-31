@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'fr.iutnantes.edt'
+    compileSdk 34
+    defaultConfig { applicationId 'fr.iutnantes.edt'; minSdk 26; targetSdk 34; versionCode 10; versionName '1.9' }
+}
